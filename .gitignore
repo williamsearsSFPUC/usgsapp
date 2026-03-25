@@ -1,0 +1,20 @@
+# R session/history files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project state
+.Rproj.user/
+
+# R package/build artifacts
+*.Rproj
+*.Rcheck/
+*.tar.gz
+
+# Environment/local secrets
+.Renviron
+.env
+.env.*
+
+# macOS
+.DS_Store
